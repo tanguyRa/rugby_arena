@@ -1,0 +1,56 @@
+[
+    {
+        "tick": 0,
+        "actor_id": "tank_01",
+        "action": "RUN_VECTOR",
+        "start_pos": {
+            "x": 0,
+            "y": 10
+        },
+        "end_pos": {
+            "x": 30,
+            "y": 10
+        },
+        "vector": {
+            "x": 6,
+            "y": 0
+        },
+        "duration_ticks": 150
+    },
+    {
+        "tick": 0,
+        "actor_id": "winger_02",
+        "action": "RUN_VECTOR",
+        "start_pos": {
+            "x": 10,
+            "y": 10
+        },
+        "end_pos": {
+            "x": 0,
+            "y": 10
+        },
+        "vector": {
+            "x": -2,
+            "y": 0
+        },
+        "duration_ticks": 150
+    },
+    {
+        "tick": 38,
+        "actor_id": "tank_01",
+        "action": "TACKLED",
+        "start_pos": {
+            "x": 7.59,
+            "y": 10
+        },
+        "end_pos": {
+            "x": 9.12,
+            "y": 10
+        },
+        "vector": {
+            "x": 3.06,
+            "y": 0
+        },
+        "duration_ticks": 15
+    }
+]

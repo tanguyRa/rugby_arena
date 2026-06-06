@@ -1,0 +1,32 @@
+{
+    "match_id": "match_99_rugby",
+    "max_seconds": 5,
+    "initial_units": [
+        {
+            "id": "attacker_tank",
+            "mass": 120.0,
+            "position": {
+                "x": 0.0,
+                "y": 10.0
+            },
+            "velocity": {
+                "x": 6.0,
+                "y": 0.0
+            },
+            "base_action": "RUN_VECTOR"
+        },
+        {
+            "id": "defender_winger",
+            "mass": 70.0,
+            "position": {
+                "x": 12.0,
+                "y": 10.0
+            },
+            "velocity": {
+                "x": -2.0,
+                "y": 0.0
+            },
+            "base_action": "RUN_VECTOR"
+        }
+    ]
+}
